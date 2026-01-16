@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Affiliate TikTok Neo Landing</title>
+
+<style>
+/* =====================
+   RESET & GLOBAL
+===================== */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body{
+  background:#05060a;
+  color:#fff;
+  overflow-x:hidden;
+}
+
+/* =====================
+   NEON EFFECT
+===================== */
+.neon{
+  color:#00fff0;
+  text-shadow:
+    0 0 5px #00fff0,
+    0 0 15px #00fff0,
+    0 0 30px #00cfc4;
+}
+
+.glow-box{
+  background:rgba(255,255,255,0.06);
+  border:1px solid rgba(0,255,240,0.3);
+  box-shadow:0 0 20px rgba(0,255,240,0.15);
+  border-radius:18px;
+  padding:25px;
+  transition:.4s;
+}
+
+.glow-box:hover{
+  transform:translateY(-6px) scale(1.02);
+  box-shadow:0 0 40px rgba(0,255,240,0.35);
+}
+
+/* =====================
+   NAVBAR
+===================== */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  z-index:1000;
+  backdrop-filter:blur(10px);
+  background:rgba(0,0,0,0.6);
+  border-bottom:1px solid rgba(0,255,240,.2);
+}
+
+.nav-container{
+  max-width:1200px;
+  margin:auto;
+  padding:15px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+nav a{
+  color:#fff;
+  text-decoration:none;
+  margin-left:20px;
+  font-size:0.95rem;
+  transition:.3s;
+}
+
+nav a:hover{
+  color:#00fff0;
+}
+
+/* =====================
+   HERO
+===================== */
+header{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:120px 20px 60px;
+}
+
+header h1{
+  font-size:3rem;
+  margin-bottom:20px;
+}
+
+header p{
+  max-width:600px;
+  margin:auto;
+  opacity:.85;
+}
+
+.cta{
+  display:inline-block;
+  margin-top:30px;
+  padding:14px 34px;
+  border-radius:30px;
+  background:#00fff0;
+  color:#000;
+  font-weight:bold;
+  text-decoration:none;
+  box-shadow:0 0 25px rgba(0,255,240,.6);
+  transition:.3s;
+}
+
+.cta:hover{
+  transform:scale(1.07);
+}
+
+/* =====================
+   SECTION
+===================== */
+section{
+  padding:90px 20px;
+}
+
+.container{
+  max-width:1200px;
+  margin:auto;
+}
+
+.title{
+  text-align:center;
+  margin-bottom:60px;
+}
+
+.title h2{
+  font-size:2.2rem;
+  margin-bottom:10px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+/* =====================
+   VIDEO
+===================== */
+.video-box{
+  position:relative;
+  padding-top:56.25%;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 0 40px rgba(0,255,240,.25);
+}
+
+.video-box iframe{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  border:none;
+}
+
+/* =====================
+   IMAGE
+===================== */
+.img-box img{
+  width:100%;
+  border-radius:18px;
+  box-shadow:0 0 30px rgba(0,255,240,.25);
+}
+
+/* =====================
+   STEP
+===================== */
+.step{
+  display:flex;
+  gap:15px;
+  margin-bottom:18px;
+}
+
+.step span{
+  min-width:36px;
+  height:36px;
+  border-radius:50%;
+  background:#00fff0;
+  color:#000;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:bold;
+}
+
+/* =====================
+   FOOTER
+===================== */
+footer{
+  text-align:center;
+  padding:40px;
+  opacity:.7;
+}
+
+/* =====================
+   ANIMATION
+===================== */
+@keyframes pulse{
+  0%{box-shadow:0 0 15px #00fff0;}
+  50%{box-shadow:0 0 40px #00fff0;}
+  100%{box-shadow:0 0 15px #00fff0;}
+}
+
+.pulse{
+  animation:pulse 3s infinite;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media(max-width:600px){
+  header h1{font-size:2.2rem;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-container">
+    <strong class="neon">AFFILIATE NEO</strong>
+    <div>
+      <a href="#keunggulan">Keunggulan</a>
+      <a href="#video">Video</a>
+      <a href="#step">Step</a>
+      <a href="#mulai">Mulai</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header>
+  <div>
+    <h1 class="neon">Affiliate TikTok Tanpa Wajah</h1>
+    <p>Bangun penghasilan dari video pendek, tanpa tampil kamera, tanpa stok barang, dan full sistem.</p>
+    <a href="#mulai" class="cta pulse">Mulai Sekarang</a>
+  </div>
+</header>
+
+<!-- KEUNGGULAN -->
+<section id="keunggulan">
+  <div class="container">
+    <div class="title">
+      <h2 class="neon">Kenapa Ini Works?</h2>
+      <p>Algoritma TikTok suka rasa, bukan rupa</p>
+    </div>
+
+    <div class="grid">
+      <div class="glow-box">
+        <h3 class="neon">Faceless</h3>
+        <p>Tanpa wajah, cukup teks, tangan, atau screen.</p>
+      </div>
+      <div class="glow-box">
+        <h3 class="neon">Viral System</h3>
+        <p>Satu video bisa jualan berkali-kali.</p>
+      </div>
+      <div class="glow-box">
+        <h3 class="neon">Komisi Otomatis</h3>
+        <p>Keranjang kuning langsung closing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section id="video">
+  <div class="container">
+    <div class="title">
+      <h2 class="neon">Contoh Video Konsep</h2>
+      <p>Struktur pendek, hook cepat</p>
+    </div>
+
+    <div class="video-box">
+      <!-- GANTI LINK VIDEO -->
+      <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- IMAGE -->
+<section>
+  <div class="container">
+    <div class="title">
+      <h2 class="neon">Visual yang Memicu Klik</h2>
+    </div>
+
+    <div class="grid">
+      <div class="img-box"><img src="https://picsum.photos/500/300?1"></div>
+      <div class="img-box"><img src="https://picsum.photos/500/300?2"></div>
+      <div class="img-box"><img src="https://picsum.photos/500/300?3"></div>
+    </div>
+  </div>
+</section>
+
+<!-- STEP -->
+<section id="step">
+  <div class="container">
+    <div class="title">
+      <h2 class="neon">Step-by-Step</h2>
+    </div>
+
+    <div class="glow-box">
+      <div class="step"><span>1</span><p>Daftar TikTok Affiliate</p></div>
+      <div class="step"><span>2</span><p>Pilih produk problem solver</p></div>
+      <div class="step"><span>3</span><p>Buat video 15–30 detik</p></div>
+      <div class="step"><span>4</span><p>Arahkan ke keranjang kuning</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="mulai">
+  <div class="container">
+    <div class="title">
+      <h2 class="neon">Siap Mulai?</h2>
+      <p>Posting hari ini, bukan besok</p>
+      <a href="#" class="cta pulse">Gas Sekarang</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Affiliate Neo System
+</footer>
+
+<script>
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.onclick=e=>{
+    e.preventDefault();
+    document.querySelector(a.getAttribute('href'))
+    .scrollIntoView({behavior:'smooth'});
+  }
+});
+</script>
+
+</body>
+</html>
